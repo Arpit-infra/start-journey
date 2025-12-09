@@ -3,3 +3,4 @@ git
 docker
 terraform
 crazy shit
+well changed to my email
